@@ -1,0 +1,82 @@
+body{
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: #e4dcdc;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction:column;
+    align-items: center;
+}
+h1{
+    font-size: 2em;
+    margin: 20px 0;
+    color:hsl(0, 26%, 7%);
+
+}
+.choices{
+    margin-bottom: 30px 0;
+}
+.choices button{
+    font-size: 7.5rem;
+    min-width: 100px;
+    margin: 0 10px;
+    padding: 10px 20px;
+    cursor: pointer;
+    background-color: #0f8b7d;
+    border-radius: 250px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition:background-color 0.2s ease;
+    
+}
+.choices button:hover{
+    background-color:hsl(170, 20%, 30%);
+}
+.scoreDisplay{
+    font-size: 2rem;
+    margin: 10px 0;
+}
+.greenText,#playerScore{
+    color: hsl(136, 90%, 42%);
+}
+#playerDisplay, #computerDisplay, #resultDisplay{
+    font-size: 2.5rem;
+    margin: 10px 0;
+    color: hsl(0, 57%, 63%);
+    
+}
+#resultDisplay{
+    font-weight: bold;
+    color: hsl(0, 0%, 20%);
+    margin-top:20px;
+}
+#roundDisplay, #gameStatus{
+    font-size: 1.5rem;
+    margin: 10px 0;
+}
+#gameStatus{
+    font-weight: bold;
+}
+#playAgain{
+    font-size: 1.2rem;
+    margin: 10px 0;
+    padding: 10px 20px;
+    cursor: pointer;
+    border: none;
+    border-radius: 8px;
+    background-color: #0f8b7d;
+    color: white;
+}
+#playAgain:hover{
+    background-color: hsl(170, 20%, 30%);
+}
+.choices button:disabled{
+    cursor: not-allowed;
+    opacity: 0.6;
+}
+.greenText{
+    color: hsl(120, 100%, 25%);
+}
+.redText,#computerScore{
+    color: hsl(0, 88%, 39%);
+}
